@@ -2,26 +2,26 @@
 
 Una Progressive Web App (PWA) completa para gestión de tareas construida con Next.js, que incluye funcionalidades offline, notificaciones push, integración con APIs del dispositivo y sincronización con servidor.
 
-## 🚀 Características Principales
+## Características Principales
 
-### ✅ Funcionalidades Core
+### Funcionalidades Core
 - **Task Manager CRUD**: Crear, leer, actualizar y eliminar tareas
 - **Almacenamiento Local**: Persistencia de datos con localStorage
 - **Sincronización**: Sincronización automática con servidor cuando hay conexión
 - **Modo Offline**: Funcionalidad completa sin conexión a internet
 
-### 📱 PWA Features
+### PWA Features
 - **Instalable**: Se puede instalar como app nativa
 - **Service Worker**: Cache inteligente para funcionalidad offline
 - **Manifest**: Configuración completa de PWA
 - **Responsive**: Diseño adaptativo para todos los dispositivos
 
-### 🔔 Notificaciones
+### Notificaciones
 - **Push Notifications**: Sistema completo de notificaciones
 - **Recordatorios**: Programación de recordatorios para tareas
 - **Estados**: Notificaciones para creación, completado y sincronización
 
-### 📲 APIs del Dispositivo
+### APIs del Dispositivo
 - **Geolocalización**: Obtener ubicación actual del usuario
 - **Cámara**: Tomar fotos desde la aplicación
 - **Vibración**: Feedback háptico para acciones
@@ -29,12 +29,12 @@ Una Progressive Web App (PWA) completa para gestión de tareas construida con Ne
 - **Orientación**: Detección de orientación del dispositivo
 - **Red**: Información del tipo de conexión
 
-### 🖥️ Backend API
+### Backend API
 - **REST API**: Endpoints completos para gestión de tareas
 - **Estadísticas**: API para obtener métricas del servidor
 - **Sincronización**: Endpoints para sincronización de datos
 
-## 🛠️ Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
 - **Frontend**: Next.js 14 con App Router
 - **Styling**: Tailwind CSS
@@ -44,7 +44,7 @@ Una Progressive Web App (PWA) completa para gestión de tareas construida con Ne
 - **Storage**: localStorage + Server sync
 - **TypeScript**: Tipado completo
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 pwa/
@@ -71,7 +71,7 @@ pwa/
 └── README.md
 ```
 
-## 🚀 Instalación y Uso
+## Instalación y Uso
 
 ### Prerrequisitos
 - Node.js 18 o superior
@@ -108,33 +108,33 @@ npm run build
 npm start
 ```
 
-## 📱 Funcionalidades Detalladas
+## Funcionalidades Detalladas
 
 ### Gestión de Tareas
-- ✅ Crear nuevas tareas con título y descripción
-- ✅ Marcar tareas como completadas/pendientes
-- ✅ Eliminar tareas
-- ✅ Agregar ubicación a las tareas
-- ✅ Programar recordatorios
+- Crear nuevas tareas con título y descripción
+- Marcar tareas como completadas/pendientes
+- Eliminar tareas
+- Agregar ubicación a las tareas
+- Programar recordatorios
 
 ### Modo Offline
-- ✅ Todas las operaciones funcionan sin conexión
-- ✅ Sincronización automática al recuperar conexión
-- ✅ Indicador visual del estado de conexión
-- ✅ Cache inteligente de recursos
+- Todas las operaciones funcionan sin conexión
+- Sincronización automática al recuperar conexión
+- Indicador visual del estado de conexión
+- Cache inteligente de recursos
 
 ### Notificaciones Push
-- ✅ Solicitud de permisos automática
-- ✅ Notificaciones de tareas creadas
-- ✅ Notificaciones de tareas completadas
-- ✅ Notificaciones de sincronización
-- ✅ Recordatorios programables
+- Solicitud de permisos automática
+- Notificaciones de tareas creadas
+- Notificaciones de tareas completadas
+- Notificaciones de sincronización
+- Recordatorios programables
 
 ### APIs del Dispositivo
-- ✅ **Geolocalización**: Botón para obtener ubicación actual
-- ✅ **Cámara**: Botón para tomar fotos
-- ✅ **Vibración**: Feedback en acciones importantes
-- ✅ **Info del Dispositivo**: Batería, orientación, red
+- **Geolocalización**: Botón para obtener ubicación actual
+- **Cámara**: Botón para tomar fotos
+- **Vibración**: Feedback en acciones importantes
+- **Info del Dispositivo**: Batería, orientación, red
 
 ### Backend API
 
@@ -151,7 +151,7 @@ npm start
 **Estadísticas**
 - `GET /api/tasks/stats` - Obtener estadísticas del servidor
 
-## 🔧 Configuración
+## Configuración
 
 ### PWA Configuration
 El archivo `next.config.js` incluye la configuración completa de PWA:
@@ -173,7 +173,7 @@ El `manifest.json` define:
 - Modo de visualización
 - Orientación preferida
 
-## 🧪 Testing
+## Testing
 
 ### Probar Funcionalidad Offline
 1. Abrir DevTools (F12)
@@ -202,7 +202,7 @@ El `manifest.json` define:
 3. **Vibración**: Completar una tarea (en dispositivos móviles)
 4. **Info del Dispositivo**: Hacer clic en el botón de información
 
-## 🚀 Despliegue
+## Despliegue
 
 ### Vercel (Recomendado)
 1. Conectar repositorio a Vercel
@@ -215,7 +215,7 @@ El `manifest.json` define:
 - **Railway**: Soporte completo para Next.js
 - **Heroku**: Con buildpack de Node.js
 
-## 📝 Notas Importantes
+## Notas Importantes
 
 ### HTTPS Requerido
 Algunas funcionalidades requieren HTTPS en producción:
@@ -235,7 +235,7 @@ Algunas funcionalidades requieren HTTPS en producción:
 - Las notificaciones requieren permisos del usuario
 - Algunas APIs del dispositivo no están disponibles en todos los navegadores
 
-## 🤝 Contribución
+## Contribución
 
 1. Fork el proyecto
 2. Crear una rama para tu feature (`git checkout -b feature/AmazingFeature`)
@@ -243,11 +243,11 @@ Algunas funcionalidades requieren HTTPS en producción:
 4. Push a la rama (`git push origin feature/AmazingFeature`)
 5. Abrir un Pull Request
 
-## 📄 Licencia
+## Licencia
 
 Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más detalles.
 
-## 🆘 Soporte
+## Soporte
 
 Si encuentras algún problema o tienes preguntas:
 1. Revisa la documentación
@@ -256,4 +256,4 @@ Si encuentras algún problema o tienes preguntas:
 
 ---
 
-**¡Disfruta usando tu PWA Task Manager! 🎉**
+**Disfruta usando tu PWA Task Manager.**
