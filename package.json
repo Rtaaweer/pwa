@@ -1,0 +1,34 @@
+{
+  "name": "pwa-task-manager",
+  "version": "1.0.0",
+  "description": "Una Progressive Web App completa para gestión de tareas con Next.js",
+  "main": "index.js",
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start": "cd frontend && npm start",
+    "lint": "cd frontend && npm run lint",
+    "install-deps": "cd frontend && npm install"
+  },
+  "keywords": [
+    "pwa",
+    "progressive-web-app",
+    "nextjs",
+    "task-manager",
+    "offline",
+    "notifications",
+    "device-apis",
+    "typescript",
+    "tailwindcss"
+  ],
+  "author": "Tu Nombre",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tu-usuario/pwa-task-manager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tu-usuario/pwa-task-manager/issues"
+  },
+  "homepage": "https://github.com/tu-usuario/pwa-task-manager#readme"
+}
