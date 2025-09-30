@@ -93,7 +93,7 @@ export function useTasks() {
     }
   }, []);
 
-  // Guardar tareas en localStorage cuando cambien
+  // Guardar tareas en localStorage
   useEffect(() => {
     if (tasks.length > 0) {
       localStorage.setItem('tasks', JSON.stringify(tasks));

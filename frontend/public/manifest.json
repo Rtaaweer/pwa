@@ -1,7 +1,7 @@
 {
   "name": "TaskMaster PWA",
   "short_name": "TaskMaster",
-  "description": "Tu gestor de tareas inteligente - Aplicación Web Progresiva",
+  "description": "Gestor de tareas - Aplicación Web Progresiva",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#1e40af",

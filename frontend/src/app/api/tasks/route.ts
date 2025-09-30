@@ -85,7 +85,6 @@ export async function PUT(request: NextRequest) {
     }
 
     // Sincronización simple: reemplazar todas las tareas
-    // En una implementación real, harías una sincronización más inteligente
     const syncedTasks = taskStore.syncTasks(clientTasks);
 
     return NextResponse.json({
